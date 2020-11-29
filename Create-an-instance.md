@@ -52,4 +52,4 @@ $saturn->instance();
 ```
 
 ## Up next
-Get to know the query interface.
+Get to know the [query interface](https://github.com/Joe45M/saturn/wiki/Query-interface).
